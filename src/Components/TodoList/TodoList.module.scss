@@ -1,1 +1,29 @@
+// TodoList.module.scss
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 
+li {
+  background: white;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+
+
+  &:hover {
+    background: #f0f4ff;
+  }
+}
+
+.crossedOut {
+  text-decoration: line-through;
+  color: #aaa;
+  opacity: 0.7;
+}

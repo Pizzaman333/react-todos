@@ -1,11 +1,11 @@
-import styles from "./Info.module.scss"; 
+import styles from "./Info.module.scss";
 
-export const Info = () => {
+export const Info = ({ totalNumber, numberOfDone }) => {
   return (
     <div className={styles.info}>
       <h2>Todo List</h2>
-      <p>Number of tasks: </p>
-      <p>Done:</p>
+      <p>Number of tasks: {totalNumber}</p>
+      <p>Done: {numberOfDone}</p>
     </div>
   );
 };
